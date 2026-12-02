@@ -254,3 +254,42 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Calculadora ─────────────────────────────────────────────── */
+.calc-layout       { display: grid; grid-template-columns: 320px 1fr; gap: 16px; margin-top: 24px; align-items: start; }
+.calc-inputs       { }
+.calc-resultado    { display: flex; flex-direction: column; gap: 12px; }
+.calc-presets      { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.calc-preset       { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 4px 10px; font-size: 12px; cursor: pointer; color: var(--text-muted); transition: all 0.15s; }
+.calc-preset:hover { border-color: var(--accent); color: var(--accent); }
+.calc-preset--active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.calc-kpi-main       { text-align: center; padding: 32px; }
+.calc-kpi-main__label { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
+.calc-kpi-main__value { font-size: 40px; font-weight: 700; color: var(--accent); }
+.calc-kpi-main__sub   { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+
+.calc-kpis-grid       { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.calc-kpi-mini        { padding: 16px; }
+.calc-kpi-mini__label { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+.calc-kpi-mini__value { font-size: 18px; font-weight: 600; }
+
+.calc-barra       { height: 16px; border-radius: 8px; overflow: hidden; display: flex; background: var(--border); }
+.calc-barra__principal { background: var(--accent); }
+.calc-barra__juros     { background: var(--success); }
+.calc-barra-legend     { display: flex; gap: 20px; font-size: 12px; color: var(--text-muted); margin-top: 10px; }
+.calc-dot              { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; }
+.calc-dot--principal   { background: var(--accent); }
+.calc-dot--juros       { background: var(--success); }
+
+.calc-tabela-wrap    { overflow-x: auto; margin-top: 8px; max-height: 320px; overflow-y: auto; }
+.calc-tabela         { width: 100%; border-collapse: collapse; font-size: 13px; }
+.calc-tabela th      { padding: 8px 12px; text-align: right; color: var(--text-muted); font-weight: 500; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg-surface); }
+.calc-tabela th:first-child { text-align: center; }
+.calc-tabela td      { padding: 7px 12px; text-align: right; border-bottom: 1px solid var(--border); }
+.calc-tabela td:first-child { text-align: center; color: var(--text-muted); }
+.calc-tabela tr:hover td    { background: var(--bg-hover); }
+
+@media (max-width: 768px) {
+  .calc-layout { grid-template-columns: 1fr; }
+}
