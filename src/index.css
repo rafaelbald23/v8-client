@@ -254,3 +254,31 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Sidebar refinada (investidor) ──────────────────────────── */
+.sidebar__brand        { display: flex; align-items: center; gap: 8px; padding: 20px; border-bottom: 1px solid var(--border); }
+.sidebar__brand-logo   { background: var(--accent); color: #fff; font-weight: 800; font-size: 14px; width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+.sidebar__brand-text   { font-weight: 700; font-size: 15px; }
+.sidebar__nav-group    { display: flex; flex-direction: column; gap: 2px; }
+.sidebar__nav-divider  { height: 1px; background: var(--border); margin: 8px 10px; }
+.sidebar__user-info    { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.sidebar__user-avatar  {
+  width: 32px; height: 32px; border-radius: 50%;
+  background: var(--accent); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 14px; flex-shrink: 0;
+}
+.sidebar__user-name    { font-size: 13px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sidebar__user-role    { font-size: 11px; color: var(--text-muted); }
+
+/* ── Configuracoes ───────────────────────────────────────────── */
+.config-info-list   { display: flex; flex-direction: column; }
+.config-info-item   {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 0; border-bottom: 1px solid var(--border);
+}
+.config-info-item:last-child { border-bottom: none; }
+.config-info-item__label { font-size: 13px; color: var(--text-muted); }
+.config-info-item__value { font-size: 13px; }
+
+.card--danger { border-color: rgba(239,68,68,0.3); }
