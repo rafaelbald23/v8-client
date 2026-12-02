@@ -254,3 +254,41 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Solicitação (tomador) ───────────────────────────────────── */
+.sol-layout      { display: grid; grid-template-columns: 1fr 320px; gap: 16px; align-items: start; }
+.sol-simulacao   { }
+.sol-sim-item    { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.sol-sim-item:last-child { border-bottom: none; }
+.sol-sim-item--destaque { padding: 16px 0; }
+@media (max-width: 768px) { .sol-layout { grid-template-columns: 1fr; } }
+
+/* ── Solicitações (investidor) ───────────────────────────────── */
+.sol-lista       { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+.sol-card        { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.sol-card__header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.sol-card__info  { display: flex; flex-direction: column; gap: 2px; }
+.sol-card__valor { font-size: 20px; font-weight: 700; }
+.sol-card__sub   { font-size: 13px; color: var(--text-muted); }
+.sol-card__pre   { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 14px; }
+.sol-card__pre-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.sol-card__pre-label { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+.sol-card__pre-value { font-size: 13px; font-weight: 500; }
+.sol-card__actions { display: flex; justify-content: space-between; align-items: center; padding-top: 4px; }
+
+/* ── Modal ───────────────────────────────────────────────────── */
+.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 24px; }
+.modal         { background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius); width: 100%; max-width: 640px; max-height: 85vh; display: flex; flex-direction: column; }
+.modal__header { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid var(--border); }
+.modal__title  { font-size: 16px; font-weight: 600; }
+.modal__close  { background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 18px; padding: 0; }
+.modal__body   { overflow-y: auto; padding: 24px; flex: 1; }
+
+/* ── Análise detalhada ───────────────────────────────────────── */
+.analise-detalhada { display: flex; flex-direction: column; gap: 20px; }
+.analise-section   { }
+.analise-section h3 { font-size: 13px; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px; }
+.analise-grid      { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.analise-grid > div { display: flex; flex-direction: column; gap: 2px; }
+.analise-grid span  { font-size: 11px; color: var(--text-muted); }
+.analise-grid strong { font-size: 13px; }
