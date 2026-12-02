@@ -254,3 +254,23 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Motor de Análise ────────────────────────────────────────── */
+.modal--lg { max-width: 760px; }
+.analise-motor { display: flex; flex-direction: column; gap: 20px; }
+.score-gauge { display: flex; justify-content: center; }
+.score-gauge svg { overflow: visible; }
+.padrao-item {
+  display: flex; gap: 10px; align-items: flex-start;
+  padding: 10px 12px; border-left: 3px solid var(--border);
+  background: var(--bg); border-radius: 0 6px 6px 0; font-size: 13px;
+}
+.categoria-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
+.categoria-item {
+  display: flex; flex-direction: column; gap: 2px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 7px; padding: 10px 12px;
+}
+.categoria-item span  { font-size: 11px; color: var(--text-muted); text-transform: capitalize; }
+.categoria-item strong { font-size: 14px; }
+@media (max-width: 600px) { .categoria-grid { grid-template-columns: 1fr 1fr; } }
