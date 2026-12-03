@@ -254,3 +254,23 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Central de Analise ──────────────────────────────────────── */
+.central-tabs    { display: flex; gap: 4px; padding: 0 24px; border-bottom: 1px solid var(--border); background: var(--bg-surface); }
+.central-tab     { background: none; border: none; padding: 12px 16px; font-size: 13px; cursor: pointer; color: var(--text-muted); border-bottom: 2px solid transparent; transition: all 0.15s; }
+.central-tab:hover { color: var(--text); }
+.central-tab--active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 500; }
+
+.decisao-opcoes  { display: flex; gap: 10px; flex-wrap: wrap; }
+.decisao-btn     { flex: 1; min-width: 140px; padding: 12px 16px; border-radius: 8px; border: 2px solid var(--border); background: var(--bg); color: var(--text); font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.15s; }
+.decisao-btn--aprovar:hover, .decisao-btn--aprovar.decisao-btn--selected  { border-color: var(--success); background: rgba(16,185,129,0.1); color: var(--success); }
+.decisao-btn--recusar:hover, .decisao-btn--recusar.decisao-btn--selected  { border-color: var(--danger);  background: rgba(239,68,68,0.1);   color: var(--danger);  }
+.decisao-btn--docs:hover,    .decisao-btn--docs.decisao-btn--selected     { border-color: var(--warning); background: rgba(245,158,11,0.1);  color: var(--warning); }
+
+.historico-item         { padding: 12px 0; border-bottom: 1px solid var(--border); }
+.historico-item:last-child { border-bottom: none; }
+.historico-item__header { display: flex; justify-content: space-between; gap: 8px; }
+.historico-item__acao   { font-size: 13px; font-weight: 600; }
+.historico-item__data   { font-size: 11px; color: var(--text-muted); }
+.historico-item__resp   { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+.historico-item__motivo { font-size: 12px; color: var(--text-muted); font-style: italic; margin-top: 4px; }
