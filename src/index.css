@@ -254,3 +254,20 @@ body {
 @media (max-width: 640px) {
   .dash-kpis { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ── Cobrancas ───────────────────────────────────────────────── */
+.cobr-row        { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.cobr-row:last-child { border-bottom: none; }
+.cobr-row__info  { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.cobr-row__nome  { font-size: 14px; font-weight: 500; }
+.cobr-row__sub   { font-size: 12px; color: var(--text-muted); }
+.cobr-row__contato { font-size: 11px; color: var(--text-muted); }
+.cobr-row__right { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.cobr-row__valor { font-size: 15px; font-weight: 600; }
+
+/* ── Agenda ──────────────────────────────────────────────────── */
+.agenda-item      { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 12px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; }
+.agenda-item__info { display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.agenda-item__nome { font-size: 14px; font-weight: 500; }
+.agenda-item__meta { font-size: 12px; color: var(--text-muted); }
+.agenda-item__notas { font-size: 12px; color: var(--text-muted); font-style: italic; }
